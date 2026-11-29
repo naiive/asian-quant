@@ -1,0 +1,113 @@
+//@version=6
+indicator("MAX", shorttitle="MAX", overlay=false)
+
+// ══════════════════════════════════════════
+// 函数
+// ══════════════════════════════════════════
+_gd(src, l, a) =>
+    ta.ema(src, l) * (1 + a) - ta.ema(ta.ema(src, l), l) * a
+
+_t3(src, l, a) =>
+    _gd(_gd(_gd(src, l, a), l, a), l, a)
+
+sma_tdx(src, n, m) =>
+    alpha = m / n
+    var float result = na
+    result := na(result) ? src : alpha * src + (1 - alpha) * result
+    result
+
+// ══════════════════════════════════════════
+// 输入
+// ══════════════════════════════════════════
+var grp_b = "1. Bottom · SMA"
+rsiLength        = input.int(14, "RSI Length", minval=1, group=grp_b)
+dailyThreshold   = input.int(30, "Daily RSI Threshold (Bottom)",   minval=0, maxval=100, group=grp_b)
+accumThreshold   = input.int(35, "Weekly RSI Threshold (Bottom)",  minval=0, maxval=100, group=grp_b)
+monthlyThreshold = input.int(45, "Monthly RSI Threshold (Bottom)", minval=0, maxval=100, group=grp_b)
+dailySmaLen      = input.int(200, "Daily SMA Length",   minval=1, group=grp_b)
+weeklySmaLen     = input.int(200, "Weekly SMA Length",  minval=1, group=grp_b)
+monthlySmaLen    = input.int(46,  "Monthly SMA Length", minval=1, group=grp_b)
+
+var grp_tma = "2. T3 快慢线"
+aLength    = input.int(5, "快线周期", group=grp_tma)
+Length     = input.int(8, "慢线周期", group=grp_tma)
+alphaInput = input.float(0.618, "Alpha 因子", group=grp_tma)
+
+var grp_ssma = "3. Simple SMA"
+ssma_len  = input.int(20, "Moving Average Length - LookBack Period", group=grp_ssma, minval=1)
+ssmaUpCol = input.color(color.lime, "上升颜色", group=grp_ssma)
+ssmaDnCol = input.color(color.red,  "下降颜色", group=grp_ssma)
+showNode  = input.bool(true, "显示拐点节点", group=grp_ssma)
+nodeSize  = input.int(6, "节点大小", minval=1, maxval=20, group=grp_ssma)
+
+var grp_mfa = "4. MFA 副图"
+mfaThreshold = input.float(0.01, "MFA 阈值", step=0.01, group=grp_mfa)
+
+// ══════════════════════════════════════════
+// 【主图】1. Bottom + SMA
+// ══════════════════════════════════════════
+showSurf  = timeframe.isdaily or timeframe.isweekly or timeframe.ismonthly
+isDaily   = timeframe.isdaily
+isWeekly  = timeframe.isweekly
+isMonthly = timeframe.ismonthly
+
+smaLength = isDaily ? dailySmaLen : isWeekly ? weeklySmaLen : monthlySmaLen
+smaBot    = ta.sma(close, smaLength)
+rsiVal    = ta.rsi(close, rsiLength)
+
+currentThreshold = isDaily ? dailyThreshold : isMonthly ? monthlyThreshold : accumThreshold
+inAccumZone      = showSurf and low <= smaBot and rsiVal < currentThreshold
+
+bgcolor(inAccumZone ? color.new(#3179f5, 75) : na, title="Bottom 区域背景", force_overlay=true)
+plot(showSurf ? smaBot : na, title="Bottom SMA", color=color.rgb(12, 181, 228), linewidth=2, force_overlay=true)
+
+// ══════════════════════════════════════════
+// 【主图】2. T3 快慢线
+// ══════════════════════════════════════════
+anT3     = _t3(close, aLength, alphaInput)
+nT3      = _t3(close, Length, alphaInput)
+tma_bull = anT3 > nT3
+
+c_tma   = tma_bull ? color.new(#2962ff, 50) : color.new(#ea1e64, 50)
+c_tma_f = tma_bull ? color.new(#2962ff, 85) : color.new(#ea1e64, 85)
+
+panT3 = plot(anT3, "T3 快线", c_tma, 1, force_overlay=true)
+ptma  = plot(nT3,  "T3 慢线", c_tma, 1, force_overlay=true)
+
+fill(panT3, ptma, c_tma_f)
+
+// ══════════════════════════════════════════
+// 【主图】3. Simple SMA
+// ══════════════════════════════════════════
+ssma_out = ta.sma(close, ssma_len)
+ssma_up  = ssma_out >= ssma_out[1]
+
+plot(ssma_out, title="Simple SMA", color=ssma_up ? ssmaUpCol : ssmaDnCol, linewidth=4, force_overlay=true)
+
+turnPt = ssma_up != ssma_up[1]
+plot(showNode and turnPt ? ssma_out : na, title="SMA 拐点节点",
+     color=ssma_up ? ssmaUpCol : ssmaDnCol, style=plot.style_circles, linewidth=nodeSize, force_overlay=true)
+
+// ══════════════════════════════════════════
+// 【副图】MFA(下降趋势不适用,仅用于上升趋势回踩)
+// ══════════════════════════════════════════
+var1 = (low[1] + open[1] + close[1] + high[1]) / 4
+
+diff        = low - var1
+numerator   = sma_tdx(math.abs(diff), 13, 1)
+denominator = sma_tdx(math.max(diff, 0.0), 10, 1)
+var2 = denominator == 0 ? 0.0 : numerator / denominator
+
+var3 = ta.ema(var2, 10)
+var4 = ta.lowest(low, 33)
+
+cond_val = low <= var4 ? var3 : 0.0
+var5 = ta.ema(cond_val, 3)
+
+mfa_val  = math.round(var5 * 100) / 100
+is_red   = mfa_val > mfa_val[1] and mfa_val >= mfaThreshold
+is_green = mfa_val < mfa_val[1] and mfa_val[1] >= mfaThreshold
+
+hline(0, "Zero", color=color.gray, linestyle=hline.style_dashed)
+plot(is_red   ? mfa_val : na, title="进场 (Red)",   style=plot.style_columns, color=color.rgb(242, 2, 2))
+plot(is_green ? mfa_val : na, title="洗盘 (Green)", style=plot.style_columns, color=color.rgb(9, 136, 14))
