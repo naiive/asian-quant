@@ -1499,6 +1499,26 @@
         {
             "code": "DIS",
             "name": "迪士尼"
+        },
+        {
+            "code": "XLF",
+            "name": "SPDR金融ETF"
+        },
+        {
+            "code": "FXI",
+            "name": "富时中股"
+        },
+        {
+            "code": "BIDU",
+            "name": "百度"
+        },
+        {
+            "code": "YINN",
+            "name": "三倍做多富时中国ETF"
+        },
+        {
+            "code": "KBHKD",
+            "name": "KBHKD"
         }
     ]
 }
