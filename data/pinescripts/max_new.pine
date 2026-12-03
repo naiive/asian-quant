@@ -20,6 +20,7 @@ sma_tdx(src, n, m) =>
 // 输入
 // ══════════════════════════════════════════
 var grp_b = "1. Bottom · SMA"
+showBottom       = input.bool(true, "显示 Bottom", group=grp_b)
 rsiLength        = input.int(14, "RSI Length", minval=1, group=grp_b)
 dailyThreshold   = input.int(30, "Daily RSI Threshold (Bottom)",   minval=0, maxval=100, group=grp_b)
 accumThreshold   = input.int(35, "Weekly RSI Threshold (Bottom)",  minval=0, maxval=100, group=grp_b)
@@ -29,11 +30,13 @@ weeklySmaLen     = input.int(200, "Weekly SMA Length",  minval=1, group=grp_b)
 monthlySmaLen    = input.int(46,  "Monthly SMA Length", minval=1, group=grp_b)
 
 var grp_tma = "2. T3 快慢线"
+showT3     = input.bool(true, "显示 T3 快慢线", group=grp_tma)
 aLength    = input.int(5, "快线周期", group=grp_tma)
 Length     = input.int(8, "慢线周期", group=grp_tma)
 alphaInput = input.float(0.618, "Alpha 因子", group=grp_tma)
 
 var grp_ssma = "3. Simple SMA"
+showSsma  = input.bool(true, "显示 Simple SMA", group=grp_ssma)
 ssma_len  = input.int(20, "Moving Average Length - LookBack Period", group=grp_ssma, minval=1)
 ssmaUpCol = input.color(color.lime, "上升颜色", group=grp_ssma)
 ssmaDnCol = input.color(color.red,  "下降颜色", group=grp_ssma)
@@ -41,7 +44,21 @@ showNode  = input.bool(true, "显示拐点节点", group=grp_ssma)
 nodeSize  = input.int(6, "节点大小", minval=1, maxval=20, group=grp_ssma)
 
 var grp_mfa = "4. MFA 副图"
+showMfa      = input.bool(true, "显示 MFA", group=grp_mfa)
 mfaThreshold = input.float(0.01, "MFA 阈值", step=0.01, group=grp_mfa)
+
+var grp_hul = "5. HUL"
+showHul        = input.bool(true, "显示 HUL", group=grp_hul)
+hullSrc        = input.source(close, "Source", group=grp_hul)
+modeSwitch     = input.string("Hma", "Hull Variation", options=["Hma", "Thma", "Ehma"], group=grp_hul)
+hulLength      = input.int(55, "Length(180-200 for floating S/R , 55 for swing entry)", group=grp_hul)
+lengthMult     = input.float(1.0, "Length multiplier (Used to view higher timeframes with straight band)", group=grp_hul)
+useHtf         = input.bool(false, "Show Hull MA from X timeframe? (good for scalping)", group=grp_hul)
+htf            = input.timeframe("240", "Higher timeframe", group=grp_hul)
+switchColor    = input.bool(true, "Color Hull according to trend?", group=grp_hul)
+candleCol      = input.bool(false, "Color candles based on Hull's Trend?", group=grp_hul)
+visualSwitch   = input.bool(true, "Show as a Band?", group=grp_hul)
+thicknesSwitch = input.int(1, "Line Thickness", group=grp_hul)
 
 // ══════════════════════════════════════════
 // 【主图】1. Bottom + SMA
@@ -58,8 +75,8 @@ rsiVal    = ta.rsi(close, rsiLength)
 currentThreshold = isDaily ? dailyThreshold : isMonthly ? monthlyThreshold : accumThreshold
 inAccumZone      = showSurf and low <= smaBot and rsiVal < currentThreshold
 
-bgcolor(inAccumZone ? color.new(#3179f5, 75) : na, title="Bottom 区域背景", force_overlay=true)
-plot(showSurf ? smaBot : na, title="Bottom SMA", color=color.rgb(12, 181, 228), linewidth=2, force_overlay=true)
+bgcolor(showBottom and inAccumZone ? color.new(#3179f5, 75) : na, title="[1 Bottom] 区域背景", force_overlay=true)
+plot(showBottom and showSurf ? smaBot : na, title="[1 Bottom] SMA 线", color=color.rgb(12, 181, 228), linewidth=2, force_overlay=true)
 
 // ══════════════════════════════════════════
 // 【主图】2. T3 快慢线
@@ -71,10 +88,10 @@ tma_bull = anT3 > nT3
 c_tma   = tma_bull ? color.new(#2962ff, 50) : color.new(#ea1e64, 50)
 c_tma_f = tma_bull ? color.new(#2962ff, 85) : color.new(#ea1e64, 85)
 
-panT3 = plot(anT3, "T3 快线", c_tma, 1, force_overlay=true)
-ptma  = plot(nT3,  "T3 慢线", c_tma, 1, force_overlay=true)
+panT3 = plot(showT3 ? anT3 : na, "[2 T3] 快线", c_tma, 1, force_overlay=true)
+ptma  = plot(showT3 ? nT3 : na,  "[2 T3] 慢线", c_tma, 1, force_overlay=true)
 
-fill(panT3, ptma, c_tma_f)
+fill(panT3, ptma, c_tma_f, title="[2 T3] 色带填充")
 
 // ══════════════════════════════════════════
 // 【主图】3. Simple SMA
@@ -82,14 +99,14 @@ fill(panT3, ptma, c_tma_f)
 ssma_out = ta.sma(close, ssma_len)
 ssma_up  = ssma_out >= ssma_out[1]
 
-plot(ssma_out, title="Simple SMA", color=ssma_up ? ssmaUpCol : ssmaDnCol, linewidth=4, force_overlay=true)
+plot(showSsma ? ssma_out : na, title="[3 SMA] 均线", color=ssma_up ? ssmaUpCol : ssmaDnCol, linewidth=4, force_overlay=true)
 
 turnPt = ssma_up != ssma_up[1]
-plot(showNode and turnPt ? ssma_out : na, title="SMA 拐点节点",
+plot(showSsma and showNode and turnPt ? ssma_out : na, title="[3 SMA] 拐点节点",
      color=ssma_up ? ssmaUpCol : ssmaDnCol, style=plot.style_circles, linewidth=nodeSize, force_overlay=true)
 
 // ══════════════════════════════════════════
-// 【副图】MFA(下降趋势不适用,仅用于上升趋势回踩)
+// 【副图】4. MFA(下降趋势不适用,仅用于上升趋势回踩)
 // ══════════════════════════════════════════
 var1 = (low[1] + open[1] + close[1] + high[1]) / 4
 
@@ -108,61 +125,38 @@ mfa_val  = math.round(var5 * 100) / 100
 is_red   = mfa_val > mfa_val[1] and mfa_val >= mfaThreshold
 is_green = mfa_val < mfa_val[1] and mfa_val[1] >= mfaThreshold
 
-hline(0, "Zero", color=color.gray, linestyle=hline.style_dashed)
-plot(is_red   ? mfa_val : na, title="进场 (Red)",   style=plot.style_columns, color=color.rgb(242, 2, 2))
-plot(is_green ? mfa_val : na, title="洗盘 (Green)", style=plot.style_columns, color=color.rgb(9, 136, 14))
+plot(showMfa ? 0 : na, title="[4 MFA] 零线", color=color.gray, linestyle=plot.linestyle_dashed)
+plot(showMfa and is_red   ? mfa_val : na, title="[4 MFA] 进场 (Red)",   style=plot.style_columns, color=color.rgb(242, 2, 2))
+plot(showMfa and is_green ? mfa_val : na, title="[4 MFA] 洗盘 (Green)", style=plot.style_columns, color=color.rgb(9, 136, 14))
 
 // ══════════════════════════════════════════
-// 【主图】5. HUL (由 v4 转换为 v6)
+// 【主图】5. HUL
 // ══════════════════════════════════════════
-var grp_hul = "5. HUL"
-hullSrc        = input.source(close, "Source", group=grp_hul)
-modeSwitch     = input.string("Hma", "Hull Variation", options=["Hma", "Thma", "Ehma"], group=grp_hul)
-hulLength      = input.int(55, "Length(180-200 for floating S/R , 55 for swing entry)", group=grp_hul)
-lengthMult     = input.float(1.0, "Length multiplier (Used to view higher timeframes with straight band)", group=grp_hul)
-
-useHtf         = input.bool(false, "Show Hull MA from X timeframe? (good for scalping)", group=grp_hul)
-htf            = input.timeframe("240", "Higher timeframe", group=grp_hul)
-
-switchColor    = input.bool(true, "Color Hull according to trend?", group=grp_hul)
-candleCol      = input.bool(false, "Color candles based on Hull's Trend?", group=grp_hul)
-visualSwitch   = input.bool(true, "Show as a Band?", group=grp_hul)
-thicknesSwitch = input.int(1, "Line Thickness", group=grp_hul)
-
-// HMA
 HMA(_src, _length) =>
     ta.wma(2 * ta.wma(_src, int(_length / 2)) - ta.wma(_src, _length), math.round(math.sqrt(_length)))
-// EHMA
 EHMA(_src, _length) =>
     ta.ema(2 * ta.ema(_src, int(_length / 2)) - ta.ema(_src, _length), math.round(math.sqrt(_length)))
-// THMA
 THMA(_src, _length) =>
     ta.wma(ta.wma(_src, int(_length / 3)) * 3 - ta.wma(_src, int(_length / 2)) - ta.wma(_src, _length), _length)
 
-// SWITCH
 hullMode(_mode, _src, _len) =>
     _mode == "Hma"  ? HMA(_src, _len) :
      _mode == "Ehma" ? EHMA(_src, _len) :
      _mode == "Thma" ? THMA(_src, int(_len / 2)) : na
 
-// OUT
 _hull = hullMode(modeSwitch, hullSrc, int(hulLength * lengthMult))
 HULL  = useHtf ? request.security(syminfo.tickerid, htf, _hull) : _hull
 MHULL = HULL[0]
 SHULL = HULL[2]
 
-// COLOR (全部用固定颜色写死,样式面板里才能改色)
 hullUp = HULL > HULL[2]
 hullLineCol = switchColor ? (hullUp ? color.new(#00ff00, 50) : color.new(#ff0000, 50)) : color.new(#ff9800, 50)
 hullFillCol = switchColor ? (hullUp ? color.new(#00ff00, 40) : color.new(#ff0000, 40)) : color.new(#ff9800, 40)
 hullBarCol  = switchColor ? (hullUp ? #00ff00 : #ff0000) : #ff9800
 
-// PLOT
-Fi1 = plot(MHULL, title="MHULL", color=hullLineCol, linewidth=thicknesSwitch, force_overlay=true)
-Fi2 = plot(visualSwitch ? SHULL : na, title="SHULL", color=hullLineCol, linewidth=thicknesSwitch, force_overlay=true)
+Fi1 = plot(showHul ? MHULL : na, title="[5 HUL] MHULL 线", color=hullLineCol, linewidth=thicknesSwitch, force_overlay=true)
+Fi2 = plot(showHul and visualSwitch ? SHULL : na, title="[5 HUL] SHULL 线", color=hullLineCol, linewidth=thicknesSwitch, force_overlay=true)
 alertcondition(ta.crossover(MHULL, SHULL), title="Hull trending up.", message="Hull trending up.")
 alertcondition(ta.crossover(SHULL, MHULL), title="Hull trending down.", message="Hull trending down.")
-// Ending Filler
-fill(Fi1, Fi2, title="Band Filler", color=hullFillCol)
-// BARCOLOR
-barcolor(candleCol ? hullBarCol : na)
+fill(Fi1, Fi2, title="[5 HUL] 色带填充", color=hullFillCol)
+barcolor(showHul and candleCol ? hullBarCol : na, title="[5 HUL] K线着色")
