@@ -60,3 +60,9 @@ A1X:=(A1-REF(A1,1))/REF(A1,1)*100;
 突破:=REF(EMA(C,14),1);
 距离:=(C-突破)/突破*100;
 DRAWTEXT(REF(C,1)>REF(快,1) AND REF(C,2)>REF(快,2) AND REF(C,3)>REF(快,3) AND C< 快 AND REF(快,1)>REF(慢,1) AND REF(L,1)< REF(快,1) AND O>C,H+0.07,'←减仓'),COLORGREEN;
+
+{=====趋势与牛2交叉节点（圆点）=====}
+金叉:=CROSS(趋势,牛2);
+死叉:=CROSS(牛2,趋势);
+DRAWTEXT(金叉,趋势,'●'),COLORGREEN;
+DRAWTEXT(死叉,趋势,'●'),COLORRED;

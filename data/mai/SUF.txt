@@ -1,7 +1,8 @@
 # 定义指标基础信息(缩写、全名、展示位置、指标介绍)
-indicator("SUF", "SUF", True, """SUF（Surf）指标结合 RSI 与 SMA 判断底部（抄底区）。底部区：最低价不高于 SMA 且 RSI 低于底部阈值时，在该K线位置绘制整列背景色。日线、周线、月线使用不同的 RSI 阈值与 SMA 周期，请通过参数选择当前图表周期。仅建议在日K、周K、月K使用。""")
+indicator("SUF", "SUF", True, """SUF（Surf）指标结合 RSI 与 SMA 判断底部（抄底区）。底部区：最低价不高于 SMA 且 RSI 低于底部阈值时，在该K线位置绘制整列背景色。日线、周线、月线使用不同的 RSI 阈值与 SMA 周期，默认自动识别图表周期。仅建议在日K、周K、月K使用。""")
 
 import math
+from fdatetime import period
 
 
 def calc_sma(c, length):
@@ -49,9 +50,21 @@ def calc_rsi(c, length):
     return out
 
 
+def detect_ptype():
+    """读取图表周期：1=日K，2=周K，3=月K；识别不出返回0"""
+    p = period()
+    if p == BarType.K_DAY:
+        return 1
+    if p == BarType.K_WEEK:
+        return 2
+    if p == BarType.K_MON:
+        return 3
+    return 0
+
+
 if __name__ == "__main__":
-    # 图表周期：1=日K，2=周K，3=月K（需与当前图表周期一致）
-    period_type = input_parameter("图表周期(1日2周3月)", 1)
+    # 图表周期：0=自动识别，1=日K，2=周K，3=月K（手动值优先）
+    period_type = input_parameter("图表周期(0自动1日2周3月)", 0)
     rsi_length = input_parameter("RSI周期", 14)
 
     # 底部(抄底)阈值
@@ -63,10 +76,17 @@ if __name__ == "__main__":
     weekly_sma = input_parameter("周线SMA周期", 200)
     monthly_sma = input_parameter("月线SMA周期", 46)
 
+    # 确定当前周期：自动识别，识别不出按日K处理
+    ptype = int(period_type)
+    if ptype == 0:
+        ptype = detect_ptype()
+        if ptype == 0:
+            ptype = 1
+
     # 按图表周期选择参数
-    if period_type == 1:
+    if ptype == 1:
         sma_len, bot_thr = daily_sma, daily_bot
-    elif period_type == 2:
+    elif ptype == 2:
         sma_len, bot_thr = weekly_sma, weekly_bot
     else:
         sma_len, bot_thr = monthly_sma, monthly_bot
