@@ -23,6 +23,24 @@ STRATEGY_CONFIG = {
     # 测试标的
     "CN_TEST_CODE": [],
 
+    # ############# ETF 调度配置 #############
+    # 数据周期：daily(日线), weekly(周线), monthly(月线)
+    "ETF_PERIOD": "daily",
+    # 【优先级最高】相对天数模式：None-固定日期, 0-今天, 1-昨天, 2-前天
+    "ETF_LOOKBACK_DAYS": 0,
+    # 固定日期模式
+    # ***********************
+    # LOOKBACK_DAYS 设置 None
+    # ***********************
+    "ETF_START_DATE": "20261116",
+    "ETF_END_DATE": "20261120",
+    # ***********************
+    # 龙虎榜同步配置
+    "ETF_LHB_START_DATE": "",  # 格式 YYYYMMDD，留空时使用 LOOKBACK_DAYS 逻辑
+    "ETF_LHB_END_DATE": "",  # 格式 YYYYMMDD，留空时使用 LOOKBACK_DAYS 逻辑
+    # 定向同步清单：若填入代码，则只同步这些，忽略过滤逻辑
+    "ETF_TARGET_STOCKS": [],
+
     # ############# CO 调度配置 #############
     # OKX, Binance
     "CO_EXCHANGE": "B",

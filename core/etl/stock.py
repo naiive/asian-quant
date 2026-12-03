@@ -17,6 +17,7 @@ import traceback
 import re
 from datetime import datetime, timedelta
 from concurrent.futures import ThreadPoolExecutor
+from conf.config import STRATEGY_CONFIG as sc
 
 import pandas as pd
 import numpy as np
@@ -50,28 +51,28 @@ TABLE_CONFIG = {
 
 CONFIG = {
     # 数据周期：daily(日线), weekly(周线), monthly(月线)
-    "PERIOD": "daily",
+    "PERIOD": sc.get("ETF_PERIOD"),
 
-    # 【优先级最高】相对天数模式：0-今天, 1-昨天, 2-前天
-    "LOOKBACK_DAYS": 0,
+    #【优先级最高】相对天数模式：None-固定日期, 0-今天, 1-昨天, 2-前天
+    "LOOKBACK_DAYS": sc.get("ETF_LOOKBACK_DAYS"),
 
     # 固定日期模式
     # ***********************
     # LOOKBACK_DAYS 设置 None
     # ***********************
-    "START_DATE": "20261116",
-    "END_DATE": "20261120",
+    "START_DATE": sc.get("ETF_START_DATE"),
+    "END_DATE": sc.get("ETF_END_DATE"),
     # ***********************
 
     # 定向同步清单：若填入代码，则只同步这些，忽略过滤逻辑
-    "TARGET_STOCKS": [],
+    "TARGET_STOCKS": sc.get("ETF_TARGET_STOCKS"),
 
     # 申万行业同步配置
     "SW_BATCH_SIZE": 500,   # 写库每批条数
 
     # 龙虎榜同步配置
-    "LHB_START_DATE": "",   # 格式 YYYYMMDD，留空时使用 LOOKBACK_DAYS 逻辑
-    "LHB_END_DATE": "",     # 格式 YYYYMMDD，留空时使用 LOOKBACK_DAYS 逻辑
+    "LHB_START_DATE": sc.get("ETF_LHB_START_DATE"),   # 格式 YYYYMMDD，留空时使用 LOOKBACK_DAYS 逻辑
+    "LHB_END_DATE": sc.get("ETF_LHB_END_DATE"),     # 格式 YYYYMMDD，留空时使用 LOOKBACK_DAYS 逻辑
     "LHB_BATCH_SIZE": 500,  # 写库每批条数
 
     # 并发与重试设置
