@@ -60,6 +60,26 @@ candleCol      = input.bool(false, "Color candles based on Hull's Trend?", group
 visualSwitch   = input.bool(true, "Show as a Band?", group=grp_hul)
 thicknesSwitch = input.int(1, "Line Thickness", group=grp_hul)
 
+// ───────────── 6. TRL 输入 ─────────────
+const string g1 = "6. TRL · Trend"
+const string g2 = "6. TRL · Display"
+
+showTrl          = input.bool(true, "显示 TRL（总开关）", group = g1)
+float src        = input.source(close, "Source", group = g1)
+int   almaLen    = input.int(34, "ALMA Length", minval = 5, group = g1)
+float almaOffset = input.float(0.85, "ALMA Offset", minval = 0.0, maxval = 1.0, step = 0.05, group = g1)
+float almaSigma  = input.float(6.0, "ALMA Sigma", minval = 1.0, maxval = 15.0, step = 0.5, group = g1)
+int   devLen     = input.int(34, "Deviation Length", minval = 5, group = g1)
+float devMult    = input.float(0.65, "Trend Confirmation", minval = 0.1, maxval = 3.0, step = 0.05, group = g1)
+int   slopeLen   = input.int(3, "Slope Length", minval = 1, maxval = 10, group = g1)
+float slopeMin   = input.float(0.08, "Minimum Slope", minval = 0.0, maxval = 1.0, step = 0.01, group = g1)
+int   atrLen     = input.int(14, "ATR Length", minval = 5, group = g1)
+
+bool showRibbon  = input.bool(true, "Show Trend Gradient", group = g2)
+bool paintBars   = input.bool(true, "Color Candles", group = g2)
+bool showNodes   = input.bool(true, "Show Signal Nodes", group = g2)
+
+
 // ══════════════════════════════════════════
 // 【主图】1. Bottom + SMA
 // ══════════════════════════════════════════
@@ -160,3 +180,56 @@ alertcondition(ta.crossover(MHULL, SHULL), title="Hull trending up.", message="H
 alertcondition(ta.crossover(SHULL, MHULL), title="Hull trending down.", message="Hull trending down.")
 fill(Fi1, Fi2, title="[5 HUL] 色带填充", color=hullFillCol)
 barcolor(showHul and candleCol ? hullBarCol : na, title="[5 HUL] K线着色")
+
+// ══════════════════════════════════════════
+// 【主图】6. TRL 趋势色带 + 信号节点
+// ══════════════════════════════════════════
+float alma = ta.alma(src, almaLen, almaOffset, almaSigma)
+float dev  = ta.stdev(src, devLen)
+float atr  = ta.atr(atrLen)
+
+float slopeScore = atr > 0 ? (alma - alma[slopeLen]) / atr : 0.0
+
+bool bullSetup = slopeScore > slopeMin and close > alma + dev * devMult
+bool bearSetup = slopeScore < -slopeMin and close < alma - dev * devMult
+
+// 趋势状态
+bsBull = ta.barssince(bullSetup)
+bsBear = ta.barssince(bearSetup)
+bool bull = not na(bsBull) and (na(bsBear) or bsBull < bsBear)
+bool bear = not na(bsBear) and (na(bsBull) or bsBear < bsBull)
+bool bullFlip = bull and not bull[1]
+bool bearFlip = bear and not bear[1]
+bool flip = bullFlip or bearFlip
+
+// Gradient Ribbon
+float ribbonEdge = bull ? alma - dev * 0.55 : bear ? alma + dev * 0.55 : alma
+float ribbonMid  = (alma + ribbonEdge) * 0.5
+
+float almaDraw = flip ? na : alma
+float midDraw  = flip ? na : ribbonMid
+float edgeDraw = flip ? na : ribbonEdge
+
+// 透明度为固定值
+bool ribbonOn = showTrl and showRibbon
+
+plot(ribbonOn ? edgeDraw : na, "[6 TRL] Trend Glow", color = (bull ? color.new(#00FF00, 86) : bear ? color.new(#FF0066, 86) : color.new(#555555, 86)), linewidth = 9, style = plot.style_linebr, force_overlay = true)
+pEdge = plot(ribbonOn ? edgeDraw : na, "[6 TRL] Trend Edge", color = (bull ? color.new(#00FF00, 74) : bear ? color.new(#FF0066, 74) : color.new(#555555, 74)), linewidth = 3, style = plot.style_linebr, force_overlay = true)
+pMid  = plot(ribbonOn ? midDraw : na, "[6 TRL] Trend Mid", color = (bull ? color.new(#00FF00, 100) : bear ? color.new(#FF0066, 100) : color.new(#555555, 100)), linewidth = 1, style = plot.style_linebr, force_overlay = true)
+pAlma = plot(ribbonOn ? almaDraw : na, "[6 TRL] ALMA", color = color.new(#FFFFFF, 33), linewidth = 1, style = plot.style_linebr, force_overlay = true)
+
+fill(pEdge, pMid, color = (bull ? color.new(#00FF00, 84) : bear ? color.new(#FF0066, 84) : color.new(#555555, 84)), title = "[6 TRL] 外侧填充")
+fill(pMid, pAlma, color = (bull ? color.new(#00FF00, 93) : bear ? color.new(#FF0066, 93) : color.new(#555555, 93)), title = "[6 TRL] 内侧填充")
+
+// Candles
+barcolor(showTrl and paintBars and (bull or bear) ? (bull ? color.new(#00FF00, 36) : bear ? color.new(#FF0066, 36) : color.new(#555555, 36)) : na, title = "[6 TRL] K线着色")
+
+// Signal Nodes
+plotshape(showTrl and showNodes and bullFlip, title = "[6 TRL] Bull Trend", location = location.belowbar,
+     style = shape.diamond, size = size.small, color = #00FF00, force_overlay = true)
+
+plotshape(showTrl and showNodes and bearFlip, title = "[6 TRL] Bear Trend", location = location.abovebar,
+     style = shape.diamond, size = size.small, color = #FF0066, force_overlay = true)
+
+alertcondition(bullFlip, "Bull Trend", "Bull trend started")
+alertcondition(bearFlip, "Bear Trend", "Bear trend started")
