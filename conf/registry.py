@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 
 from strategies import (
+    ttr_strategy,
     mix_strategy,
     suf_strategy,
     mfa_strategy,
@@ -12,6 +13,7 @@ from strategies import (
 )
 
 STRATEGY_REGISTRY = {
+    "ttr": ttr_strategy.run_strategy,
     "mix": mix_strategy.run_strategy,
     "suf": suf_strategy.run_strategy,
     "mfa": mfa_strategy.run_strategy,

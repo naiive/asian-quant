@@ -16,6 +16,7 @@ from indicators.surf_indicator import surf_indicator
 from indicators.stochastic_rsi_indicator import stochastic_rsi_indicator
 from indicators.sma_indicator import sma_indicator
 from indicators.tma_indicator import tma_indicator
+from indicators.trend_target_ribbon_indicator import trend_target_ribbon_indicator
 
 from core.util.func import get_sequence_values, get_anchor_stats
 
@@ -133,6 +134,7 @@ def compute_indicators(df, p):
     df = stochastic_rsi_indicator(df)
     df = sma_indicator(df, n=p["n"], cc=p["cc"])
     df = tma_indicator(df, tma_fast_length=p["tma_fast_length"], tma_slow_length=p["tma_slow_length"], tma_vfactor=p["tma_vfactor"])
+    df = trend_target_ribbon_indicator(df)
     return df
 
 def _make_result(final_row, pct, signal, symbol, strategy, label, parameters, **extra):
@@ -479,7 +481,7 @@ def _run_single_mix(df, symbol, p):
         )
 
     except Exception as e:
-        print(f"[suf:{p.get('label')}] {e}")
+        print(f"[mix:{p.get('label')}] {e}")
         return None
 
 def _run_single_tma(df, symbol, p):
@@ -541,12 +543,65 @@ def _run_single_tma(df, symbol, p):
         )
 
     except Exception as e:
-        print(f"[suf:{p.get('label')}] {e}")
+        print(f"[tma:{p.get('label')}] {e}")
+        return None
+
+def _run_single_ttr(df, symbol, p):
+    try:
+        if len(df) < 2:
+            return None
+
+        pre_row = df.iloc[-2]
+        cur_row = df.iloc[-1]
+
+        pct = (cur_row['close'] / pre_row['close'] - 1) if pre_row['close'] != 0 else 0.0
+
+        con_buy = cur_row['ttr_signal'] == 'buy'
+        cur_sell = cur_row['ttr_signal'] == 'sell'
+
+        if con_buy:
+            signal = "Long"
+        elif cur_sell:
+            signal = "Short"
+        else:
+            return None
+
+        timeframe = p["timeframe"]
+        if timeframe in ("d", "w"):
+            sma_period = 200
+        elif timeframe == "m":
+            sma_period = 46
+        else:
+            sma_period = 200
+
+        sma_diff_pct = None
+        if len(df) >= sma_period:
+            sma_value = df['close'].rolling(window=sma_period).mean().iloc[-1]
+            if sma_value and sma_value != 0:
+                sma_diff_pct = round((cur_row['close'] - sma_value) / sma_value * 100, 2)
+
+        parameters = {
+            "ttr": {"timeframe": timeframe}
+        }
+        return _make_result(
+            cur_row,
+            pct,
+            signal,
+            symbol,
+            "ttr",
+            p["label"],
+            parameters,
+            SMA=sma_period,
+            相距SMA=sma_diff_pct
+        )
+
+    except Exception as e:
+        print(f"[ttr:{p.get('label')}] {e}")
         return None
 
 def _run_single(df, symbol, p):
     df = compute_indicators(df, p)
-    runners = [_run_single_utb, _run_single_sqz, _run_single_mfa, _run_single_suf, _run_single_mix, _run_single_tma]
+    runners = [_run_single_ttr, _run_single_utb, _run_single_sqz, _run_single_mfa, _run_single_suf, _run_single_mix, _run_single_tma]
     results = [fn(df, symbol, p) for fn in runners]
     return [r for r in results if r is not None]
 
