@@ -10,38 +10,6 @@ import numpy as np
 # ============================================================
 """
 
-def _alma(s: pd.Series, length: int = 34, offset: float = 0.85, sigma: float = 6.0) -> pd.Series:
-    length = max(int(length), 1)
-    m = offset * (length - 1)
-    s_width = length / sigma
-    idx = np.arange(length, dtype=float)
-    w = np.exp(-((idx - m) ** 2) / (2.0 * (s_width ** 2)))
-    w /= w.sum()
-    return s.rolling(length).apply(lambda x: np.dot(x, w), raw=True)
-
-def _rma(s: pd.Series, length: int) -> pd.Series:
-    length = max(int(length), 1)
-    arr = s.to_numpy(dtype=float)
-    out = np.full(len(arr), np.nan)
-    valid = np.where(~np.isnan(arr))[0]
-    if len(valid) < length:
-        return pd.Series(out, index=s.index)
-    start = valid[0] + length - 1
-    out[start] = arr[valid[0]:start + 1].mean()
-    alpha = 1.0 / length
-    for i in range(start + 1, len(arr)):
-        out[i] = alpha * arr[i] + (1.0 - alpha) * out[i - 1] if not np.isnan(arr[i]) else np.nan
-    return pd.Series(out, index=s.index)
-
-def _atr(high: pd.Series, low: pd.Series, close: pd.Series, length: int = 14) -> pd.Series:
-    prev_close = close.shift(1)
-    tr = pd.concat([
-        high - low,
-        (high - prev_close).abs(),
-        (low - prev_close).abs(),
-    ], axis=1).max(axis=1)
-    return _rma(tr, length)
-
 def trend_target_ribbon_indicator(
     df: pd.DataFrame,
     src_col: str = 'close',
@@ -82,11 +50,42 @@ def trend_target_ribbon_indicator(
     low = df['low'].astype(float)
     close = df['close'].astype(float)
 
-    alma = _alma(src, alma_len, alma_offset, alma_sigma)
-    dev = src.rolling(dev_len).std(ddof=0)
-    atr = _atr(high, low, close, atr_len)
+    _alma_len = max(int(alma_len), 1)
+    _m = alma_offset * (_alma_len - 1)
+    _s_width = _alma_len / alma_sigma
+    _idx = np.arange(_alma_len, dtype=float)
+    _w = np.exp(-((_idx - _m) ** 2) / (2.0 * (_s_width ** 2)))
+    _w /= _w.sum()
+    alma = src.rolling(_alma_len).apply(lambda x: np.dot(x, _w), raw=True)
 
-    slope_score = pd.Series(np.where(atr > 0, (alma - alma.shift(slope_len)) / atr, 0.0), index=df.index)
+    dev = src.rolling(dev_len).std(ddof=0)
+
+    prev_close = close.shift(1)
+    tr = pd.concat([
+        high - low,
+        (high - prev_close).abs(),
+        (low - prev_close).abs(),
+    ], axis=1).max(axis=1)
+
+    _atr_len = max(int(atr_len), 1)
+    tr_arr = tr.to_numpy(dtype=float)
+    atr_out = np.full(len(tr_arr), np.nan)
+    valid_idx = np.where(~np.isnan(tr_arr))[0]
+    if len(valid_idx) >= _atr_len:
+        start = valid_idx[0] + _atr_len - 1
+        atr_out[start] = tr_arr[valid_idx[0]:start + 1].mean()
+        alpha = 1.0 / _atr_len
+        for i in range(start + 1, len(tr_arr)):
+            atr_out[i] = (
+                alpha * tr_arr[i] + (1.0 - alpha) * atr_out[i - 1]
+                if not np.isnan(tr_arr[i]) else np.nan
+            )
+    atr = pd.Series(atr_out, index=df.index)
+
+    slope_score = pd.Series(
+        np.where(atr > 0, (alma - alma.shift(slope_len)) / atr, 0.0),
+        index=df.index,
+    )
     bull_setup = (slope_score > slope_min) & (close > alma + dev * dev_mult)
     bear_setup = (slope_score < -slope_min) & (close < alma - dev * dev_mult)
 
