@@ -1,0 +1,92 @@
+//@version=6
+
+indicator(title='PRO', shorttitle='PRO', overlay=false)
+
+// ================= STC 参数设置 =================
+grp_stc     = 'STC 参数'
+EEEEEE      = input.int(80, 'Length', minval=1, group=grp_stc)
+BBBB        = input.int(27, 'FastLength', minval=1, group=grp_stc)
+BBBBB       = input.int(50, 'SlowLength', minval=1, group=grp_stc)
+stcFactor   = input.float(0.5, 'Smoothing Factor', step=0.1, group=grp_stc)
+
+// ================= STC 线条与背景设置 =================
+grp_stc_vis = 'STC 颜色与背景'
+upColor     = input.color(color.new(color.green, 20), '上升线条颜色', group=grp_stc_vis)
+dnColor     = input.color(color.new(color.red, 20),   '下降线条颜色', group=grp_stc_vis)
+showBg      = input.bool(true, '显示背景色', group=grp_stc_vis)
+upBgColor   = input.color(color.new(color.green, 88), '上升背景颜色', group=grp_stc_vis)
+dnBgColor   = input.color(color.new(color.red, 88),   '下降背景颜色', group=grp_stc_vis)
+bgExtOnly   = input.bool(false, '仅在超买/超卖区显示背景', group=grp_stc_vis)
+showDots    = input.bool(true, '显示STC变色节点', group=grp_stc_vis)
+
+// ================= OBV 柱状图设置 =================
+grp_obv     = 'OBV 柱状图设置'
+showObv     = input.bool(true, '显示 OBV 柱状图', group=grp_obv)
+obvSrc      = input.source(close, '数据源', group=grp_obv)
+obvLen      = input.int(20, 'OBV EMA 周期', minval=1, group=grp_obv)
+obvNormLen  = input.int(100, 'OBV 归一化回看周期 (映射到0~100)', minval=5, group=grp_obv)
+obvUpColor  = input.color(color.new(color.green, 55), 'OBV 正值柱颜色(中轴上)', group=grp_obv)
+obvDnColor  = input.color(color.new(color.red, 55),   'OBV 负值柱颜色(中轴下)', group=grp_obv)
+
+// ================= STC 计算 =================
+f_macd(float src, int fastLen, int slowLen) =>
+    ta.ema(src, fastLen) - ta.ema(src, slowLen)
+
+f_stc(int length, int fastLen, int slowLen, float factor) =>
+    var float stc1 = 0.0
+    var float pf   = 0.0
+    var float stc2 = 0.0
+    var float stc  = 0.0
+
+    float macdVal = f_macd(close, fastLen, slowLen)
+    float low1    = ta.lowest(macdVal, length)
+    float span1   = ta.highest(macdVal, length) - low1
+    stc1         := span1 > 0.0 ? (macdVal - low1) / span1 * 100.0 : nz(stc1[1])
+
+    pf           := na(pf[1]) ? stc1 : pf[1] + factor * (stc1 - pf[1])
+    float low2    = ta.lowest(pf, length)
+    float span2   = ta.highest(pf, length) - low2
+    stc2         := span2 > 0.0 ? (pf - low2) / span2 * 100.0 : nz(stc2[1])
+
+    stc          := na(stc[1]) ? stc2 : stc[1] + factor * (stc2 - stc[1])
+    stc
+
+float mAAAAA = f_stc(EEEEEE, BBBB, BBBBB, stcFactor)
+bool isUp    = mAAAAA > mAAAAA[1]
+color mColor = isUp ? upColor : dnColor
+
+if mAAAAA[3] <= mAAAAA[2] and mAAAAA[2] > mAAAAA[1] and mAAAAA > 75.0
+    alert('Red', alert.freq_once_per_bar)
+if mAAAAA[3] >= mAAAAA[2] and mAAAAA[2] < mAAAAA[1] and mAAAAA < 25.0
+    alert('Green', alert.freq_once_per_bar)
+
+// ================= OBV 振荡器计算 =================
+float deltaSrc  = ta.change(obvSrc)
+float obvStep   = deltaSrc > 0.0 ? volume : deltaSrc < 0.0 ? -volume : 0.0
+float obvVal    = ta.cum(obvStep)
+float obvOsc    = obvVal - ta.ema(obvVal, obvLen)
+
+float obvAbsMax = ta.highest(math.abs(obvOsc), obvNormLen)
+float obvNorm   = obvAbsMax > 0.0 ? 50.0 + (obvOsc / obvAbsMax) * 50.0 : 50.0
+color obvColor  = obvOsc >= 0.0 ? obvUpColor : obvDnColor
+
+// ================= 绘制 =================
+// OBV 中轴柱状图
+plot(showObv ? obvNorm : na, title='OBV 中轴柱状图', style=plot.style_columns, color=obvColor, histbase=50.0)
+hline(50.0, title='OBV 中轴 (50)', linestyle=hline.style_dotted, color=color.new(color.gray, 45))
+
+// STC 主线与 25/75 通道
+plot(mAAAAA, color=mColor, title='STC', linewidth=2)
+ul = plot(25.0, color=color.new(color.gray, 70), title='超卖线 25')
+ll = plot(75.0, color=color.new(color.gray, 70), title='超买线 75')
+fill(ul, ll, color=color.new(color.gray, 96), title='中间区域填充')
+
+// STC 背景色
+bool inExtreme = mAAAAA > 75.0 or mAAAAA < 25.0
+bool bgCond    = showBg and (not bgExtOnly or inExtreme)
+bgcolor(bgCond ? (isUp ? upBgColor : dnBgColor) : na, title='STC背景')
+
+// STC 变色节点
+bool prevIsUp     = bar_index == 0 ? isUp : isUp[1]
+bool colorChanged = isUp != prevIsUp
+plot(showDots and colorChanged ? mAAAAA : na, title='变色节点', style=plot.style_circles, color=mColor, linewidth=2)
