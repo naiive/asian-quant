@@ -1,0 +1,42 @@
+# 定义指标基础信息(缩写、全名、展示位置、指标介绍)
+indicator('OBS', 'OBS', False)
+
+from ftool import iff
+
+
+def obv():
+    """
+    计算累计能量线 OBV
+    """
+    va = iff(close() > ref(close(), 1), vol(), iff(close() < ref(close(), 1), -vol(), 0))
+    obv_ = sum(va, 0)
+    return obv_
+
+
+def obv_osc(length=20):
+    """
+    计算 OBV 震荡指标: OBV - EMA(OBV, length)
+    """
+    os = obv()
+    osc = os - os.ema(length)
+    return osc
+
+
+# 当使用该指标时，执行以下代码
+if __name__ == "__main__":
+    # 获取用户输入的参数值，当用户未输入时使用默认值
+    length = input_parameter("EMA周期", 20)
+
+    # 计算指标
+    osc = obv_osc(length)
+
+    # 正负分段（iff 不接受 None，这里用 0 代替）
+    pos_osc = iff(osc > 0, osc, 0)
+    neg_osc = iff(osc <= 0, osc, 0)
+
+    # 绘制指标线
+    plot("OBV_POS", pos_osc, color=Color.hex("#00C853"), linewidth=2)
+    plot("OBV_NEG", neg_osc, color=Color.hex("#FF5252"), linewidth=2)
+
+    # 输出用于指标回测的参数
+    output_parameter(OBV_OSC=osc)
