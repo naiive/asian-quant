@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 
-import json
 from conf.config import STRATEGY_CONFIG
 from indicators.trend_target_ribbon_indicator import trend_target_ribbon_indicator
 
