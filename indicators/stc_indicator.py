@@ -132,7 +132,6 @@ def stc_indicator(
 
     return df
 
-
 if __name__ == "__main__":
     from core.util.func import debug_indicator
     debug_indicator(stc_indicator, symbol="600516", start_date="20250101", end_date="20260516")
