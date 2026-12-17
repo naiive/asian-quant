@@ -11828,7 +11828,7 @@
         },
         {
             "code": "02797",
-            "name": "QIYUNSHAN-100",
+            "name": "QIYUNSHAN FOOD",
             "type": "股票",
             "sub_type": "Equity Securities (Main Board) 主板股票"
         },
@@ -12239,12 +12239,6 @@
             "name": "CH CASTSON-OLD",
             "type": "股票",
             "sub_type": "Investment Companies"
-        },
-        {
-            "code": "02972",
-            "name": "QIYUNSHAN-500",
-            "type": "股票",
-            "sub_type": "Equity Securities (Main Board) 主板股票"
         },
         {
             "code": "02975",
@@ -15739,6 +15733,12 @@
             "sub_type": "Leveraged and Inverse 杠杆及反向产品"
         },
         {
+            "code": "07225",
+            "name": "XL2EFUND HKTECH",
+            "type": "交易型产品",
+            "sub_type": "Leveraged and Inverse 杠杆及反向产品"
+        },
+        {
             "code": "07226",
             "name": "XL2CSOPHSTECH",
             "type": "交易型产品",
@@ -15855,6 +15855,12 @@
         {
             "code": "07522",
             "name": "FI2CAMNDQ100",
+            "type": "交易型产品",
+            "sub_type": "Leveraged and Inverse 杠杆及反向产品"
+        },
+        {
+            "code": "07525",
+            "name": "XI2EFUND HKTECH",
             "type": "交易型产品",
             "sub_type": "Leveraged and Inverse 杠杆及反向产品"
         },
@@ -20083,6 +20089,42 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
+            "code": "11339",
+            "name": "JPEURUS@EP2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "11340",
+            "name": "JPEURUS@EC2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "11341",
+            "name": "JPEURHK@EP2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "11342",
+            "name": "JPEURHK@EC2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "11343",
+            "name": "JPAUDHK@EP2709A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "11344",
+            "name": "JPAUDHK@EC2709A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
             "code": "13000",
             "name": "BI-HSI @EC2612D",
             "type": "衍生权证(窝轮)",
@@ -22135,12 +22177,6 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
-            "code": "13847",
-            "name": "JPMIMAX@EC2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
             "code": "13848",
             "name": "JP-HSI @EP2612A",
             "type": "衍生权证(窝轮)",
@@ -22191,18 +22227,6 @@
         {
             "code": "13859",
             "name": "HS-HSI @EP2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "13860",
-            "name": "HSCLIFE@EP2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "13864",
-            "name": "HUALIBA@EC2612A",
             "type": "衍生权证(窝轮)",
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
@@ -22719,12 +22743,6 @@
         {
             "code": "13998",
             "name": "CTALUCO@EC2703A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "14000",
-            "name": "MSALIBA@EC2612F",
             "type": "衍生权证(窝轮)",
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
@@ -24327,12 +24345,6 @@
         {
             "code": "14413",
             "name": "MBBLKSM@EC2701A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "14414",
-            "name": "BP-CCB @EC2612A",
             "type": "衍生权证(窝轮)",
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
@@ -38281,12 +38293,6 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
-            "code": "17699",
-            "name": "SG-CCB @EC2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
             "code": "17703",
             "name": "BP-YOFC@EC2704A",
             "type": "衍生权证(窝轮)",
@@ -47089,12 +47095,6 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
-            "code": "19572",
-            "name": "BI-CCB @EC2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
             "code": "19575",
             "name": "CISPDRG@EP2710A",
             "type": "衍生权证(窝轮)",
@@ -51049,6 +51049,120 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
+            "code": "20373",
+            "name": "HS-BOCL@EC2707A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20374",
+            "name": "JP-CLIT@EC2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20376",
+            "name": "HUPOMRT@EP2707A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20377",
+            "name": "CTCSHIP@EC2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20378",
+            "name": "CTXIAMI@EP2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20379",
+            "name": "MS-CMB @EC2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20380",
+            "name": "MSMIMAX@EC2708A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20382",
+            "name": "MSTENCT@EP2706B",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20383",
+            "name": "CIGEELY@EP2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20384",
+            "name": "BI-HSBC@EC2706D",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20385",
+            "name": "HUXIAMI@EC2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20386",
+            "name": "HUPONAI@EC2711A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20387",
+            "name": "MSCTGDF@EC2707A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20388",
+            "name": "MSMIDEA@EC2709A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20389",
+            "name": "MSKINGD@EC2706A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20390",
+            "name": "BIPINAN@EC2707A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20393",
+            "name": "BI-BYD @EC2706C",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20394",
+            "name": "BIPOMRT@EC2707A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
+            "code": "20396",
+            "name": "UB-AIA @EC2707A",
+            "type": "衍生权证(窝轮)",
+            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
+        },
+        {
             "code": "20421",
             "name": "MB-MIXC@EC2702A",
             "type": "衍生权证(窝轮)",
@@ -51127,12 +51241,6 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
-            "code": "20848",
-            "name": "MS-CCB @EC2612B",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
             "code": "20850",
             "name": "BP-CATL@EP2712A",
             "type": "衍生权证(窝轮)",
@@ -51151,20 +51259,8 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
-            "code": "20923",
-            "name": "CI-CCB @EC2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
             "code": "20933",
             "name": "SG-CATL@EP2712A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "20935",
-            "name": "UB-CCB @EC2612B",
             "type": "衍生权证(窝轮)",
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
@@ -51183,12 +51279,6 @@
         {
             "code": "20982",
             "name": "JPTENCT@EC2703A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "20986",
-            "name": "CT-CCB @EC2612B",
             "type": "衍生权证(窝轮)",
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
@@ -51939,12 +52029,6 @@
         {
             "code": "23310",
             "name": "MSCSOFT@EC2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "23319",
-            "name": "HS-CCB @EC2612A",
             "type": "衍生权证(窝轮)",
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
@@ -54199,12 +54283,6 @@
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
         {
-            "code": "26933",
-            "name": "UBPETCH@EC2612A",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
             "code": "26936",
             "name": "UB-BYD @EC2612A",
             "type": "衍生权证(窝轮)",
@@ -55869,12 +55947,6 @@
         {
             "code": "28458",
             "name": "HU-TQL @EC2702B",
-            "type": "衍生权证(窝轮)",
-            "sub_type": "Derivative Warrants 衍生权证(窝轮)"
-        },
-        {
-            "code": "28459",
-            "name": "UB-CATL@EC2612A",
             "type": "衍生权证(窝轮)",
             "sub_type": "Derivative Warrants 衍生权证(窝轮)"
         },
@@ -58969,12 +59041,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "49741",
-            "name": "SG#S&P  RC2709A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "49742",
             "name": "SG#NQ100RC2709A",
             "type": "牛熊证",
@@ -59011,12 +59077,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "49749",
-            "name": "UB#DJIA RC2712I",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "49750",
             "name": "UB#DJIA RP28129",
             "type": "牛熊证",
@@ -59043,12 +59103,6 @@
         {
             "code": "49757",
             "name": "UB#NQ100RC2712M",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "49760",
-            "name": "SG#DJIA RC2712G",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -59935,12 +59989,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53023",
-            "name": "UB#HSI  RC28037",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53024",
             "name": "UB#ALIBARP2812Q",
             "type": "牛熊证",
@@ -60075,12 +60123,6 @@
         {
             "code": "53081",
             "name": "UB#HSI  RP28041",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53087",
-            "name": "HS#TENCTRC2707T",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -60517,12 +60559,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53277",
-            "name": "UB#HSI  RC2809J",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53284",
             "name": "SG#HSI  RP28043",
             "type": "牛熊证",
@@ -60661,32 +60697,14 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53349",
-            "name": "JP#HSI  RC2809C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53350",
             "name": "BP#MTUANRP2806B",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53353",
-            "name": "JP#HSI  RC29094",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53363",
             "name": "SG#HSI  RP28045",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53364",
-            "name": "JP#HSI  RC2809F",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -60699,12 +60717,6 @@
         {
             "code": "53374",
             "name": "GJ#HSI  RP2804P",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53375",
-            "name": "JP#HSI  RC29095",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -60757,20 +60769,8 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53393",
-            "name": "HS#HSI  RC2810S",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53394",
             "name": "MS#HSI  RP2902R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53397",
-            "name": "HS#HSI  RC2810V",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -60795,12 +60795,6 @@
         {
             "code": "53406",
             "name": "BI#HSI  RP2803P",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53408",
-            "name": "HS#HSI  RC28102",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -60877,12 +60871,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53436",
-            "name": "HS#HSI  RC2810C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53439",
             "name": "MS#HSI  RP2803E",
             "type": "牛熊证",
@@ -60937,12 +60925,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53471",
-            "name": "HS#HSI  RC2810D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53472",
             "name": "SG#TENCTRP28125",
             "type": "牛熊证",
@@ -60957,12 +60939,6 @@
         {
             "code": "53478",
             "name": "CI#HSI  RP2812H",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53479",
-            "name": "JP#TENCTRC2707A",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -61105,24 +61081,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53591",
-            "name": "GJ#HSI  RC2810L",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53592",
-            "name": "GJ#HSI  RC2810S",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53593",
-            "name": "GJ#HSI  RC2810T",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53596",
             "name": "JP#HSCEIRC2710B",
             "type": "牛熊证",
@@ -61201,24 +61159,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53629",
-            "name": "DS#HSI  RC2811B",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53631",
-            "name": "DS#HSI  RC2811C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53637",
-            "name": "DS#HSI  RC2811D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53640",
             "name": "UB#POMRTRP2812Y",
             "type": "牛熊证",
@@ -61263,12 +61203,6 @@
         {
             "code": "53684",
             "name": "JP#HSBC RP2910A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53685",
-            "name": "JP#MIMAXRC2707F",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -61507,12 +61441,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53796",
-            "name": "JP#HSI  RC29108",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53799",
             "name": "HS#HSI  RP28028",
             "type": "牛熊证",
@@ -61537,20 +61465,8 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53805",
-            "name": "CI#HSI  RC28102",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53807",
             "name": "UB#HSI  RP29109",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53813",
-            "name": "CI#HSI  RC2810V",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -61609,18 +61525,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53836",
-            "name": "HU#HSI  RC2810Y",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53837",
-            "name": "HU#HSI  RC2810B",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53839",
             "name": "HU#HSI  RP29022",
             "type": "牛熊证",
@@ -61675,24 +61579,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53861",
-            "name": "BP#HSI  RC27076",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53862",
-            "name": "BP#HSI  RC27077",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53863",
-            "name": "BP#HSI  RC2809J",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53864",
             "name": "HS#C MOBRC2710C",
             "type": "牛熊证",
@@ -61701,12 +61587,6 @@
         {
             "code": "53870",
             "name": "CI#HSI  RP2905F",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53873",
-            "name": "BP#HSI  RC2809O",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -61731,12 +61611,6 @@
         {
             "code": "53890",
             "name": "UB#AIA  RP2804A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53891",
-            "name": "BP#HSI  RC2809T",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -61849,12 +61723,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "53944",
-            "name": "BP#MTUANRC2707A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "53945",
             "name": "HU#KUASORP2812D",
             "type": "牛熊证",
@@ -61917,12 +61785,6 @@
         {
             "code": "53971",
             "name": "BP#HSI  RP2812H",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "53977",
-            "name": "CT#HSI  RC28082",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62011,32 +61873,8 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54016",
-            "name": "HS#MIMAXRC2707E",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54017",
-            "name": "UB#TENCTRC2707Y",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54022",
             "name": "SG#BAIDURP2812K",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54026",
-            "name": "UB#HSI  RC2809L",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54041",
-            "name": "UB#ALIBARC27075",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62053,12 +61891,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54053",
-            "name": "UB#HSI  RC2809Q",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54058",
             "name": "SG#JDCOMRC2705A",
             "type": "牛熊证",
@@ -62067,18 +61899,6 @@
         {
             "code": "54063",
             "name": "UB#KUASORP2804F",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54066",
-            "name": "UB#HSI  RC2809R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54067",
-            "name": "UB#HSI  RC2809U",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62137,12 +61957,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54102",
-            "name": "UB#HSI  RC2809Z",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54115",
             "name": "UB#HSI  RP2903Z",
             "type": "牛熊证",
@@ -62169,18 +61983,6 @@
         {
             "code": "54124",
             "name": "UB#KUASORC2707Q",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54132",
-            "name": "UB#MIMAXRC2705D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54135",
-            "name": "UB#HSI  RC28095",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62233,12 +62035,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54163",
-            "name": "SG#HSI  RC2811W",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54164",
             "name": "JP#TENCTRP28122",
             "type": "牛熊证",
@@ -62277,24 +62073,6 @@
         {
             "code": "54174",
             "name": "UB#TENCTRP2807K",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54176",
-            "name": "SG#HSI  RC2809S",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54177",
-            "name": "SG#HSI  RC2812W",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54179",
-            "name": "SG#HSI  RC28111",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62353,12 +62131,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54197",
-            "name": "SG#HSI  RC2810E",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54201",
             "name": "SG#HSI  RP2902X",
             "type": "牛熊证",
@@ -62413,12 +62185,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54212",
-            "name": "SG#MIMAXRC2709A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54213",
             "name": "SG#ZAI  RC2710D",
             "type": "牛熊证",
@@ -62433,12 +62199,6 @@
         {
             "code": "54223",
             "name": "SG#HSI  RP28047",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54224",
-            "name": "SG#MTUANRC2710B",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62461,44 +62221,14 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54232",
-            "name": "MS#HSI  RC28102",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54233",
             "name": "HS#YOFC RP2811A",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "54235",
-            "name": "MS#HSI  RC2810P",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54236",
-            "name": "MS#HSI  RC2810V",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54237",
-            "name": "MS#HSI  RC2810W",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "54238",
             "name": "CI#HSI  RP2807Y",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "54239",
-            "name": "MS#HSI  RC2810Q",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62533,8 +62263,20 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54250",
+            "name": "JP#HSI  RP2911X",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54253",
             "name": "HS#TENCTRP2811T",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54255",
+            "name": "JP#HSI  RP2911Y",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62617,6 +62359,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54282",
+            "name": "HS#HSI  RP2911E",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54283",
             "name": "UB#HSI  RP29016",
             "type": "牛熊证",
@@ -62635,6 +62383,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54287",
+            "name": "HS#HSI  RP2911F",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54289",
             "name": "UB#HSI  RP2808W",
             "type": "牛熊证",
@@ -62643,6 +62397,12 @@
         {
             "code": "54291",
             "name": "UB#HSI  RP2808X",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54292",
+            "name": "HS#HSI  RP2911G",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62685,6 +62445,18 @@
         {
             "code": "54304",
             "name": "HU#HSI  RP2902G",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54306",
+            "name": "HS#HSI  RP2911H",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54308",
+            "name": "CT#HSI  RC2809Z",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62767,6 +62539,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54330",
+            "name": "CT#HSI  RP2901K",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54334",
             "name": "MS#TENCTRP2810C",
             "type": "牛熊证",
@@ -62787,6 +62565,12 @@
         {
             "code": "54340",
             "name": "JP#ZIJINRP2811B",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54341",
+            "name": "CT#HSI  RC28095",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62839,6 +62623,30 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54354",
+            "name": "HS#HSI  RC2810J",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54355",
+            "name": "HS#HSI  RC2810K",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54357",
+            "name": "HS#HSI  RC2810O",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54358",
+            "name": "HS#HSI  RC2810P",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54359",
             "name": "JP#HUAHORC2704G",
             "type": "牛熊证",
@@ -62851,6 +62659,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54367",
+            "name": "GJ#HSI  RC2810U",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54368",
             "name": "JP#CATL RP2812A",
             "type": "牛熊证",
@@ -62859,6 +62673,18 @@
         {
             "code": "54370",
             "name": "HS#CNOOCRC2612C",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54372",
+            "name": "GJ#HSI  RC2810Z",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54373",
+            "name": "GJ#HSI  RP2904Z",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62893,8 +62719,20 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54386",
+            "name": "JP#HSI  RC2910K",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54387",
             "name": "JP#HSI  RP28125",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54390",
+            "name": "JP#HSI  RC2910A",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62923,8 +62761,32 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54395",
+            "name": "JP#HSI  RC2910B",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54396",
             "name": "BP#XIAMIRP2907F",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54398",
+            "name": "JP#HSI  RC2910J",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54399",
+            "name": "JP#HSI  RP2911Z",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54400",
+            "name": "JP#HSI  RP29113",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62941,6 +62803,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54403",
+            "name": "JP#XIAMIRC2707D",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54406",
             "name": "BI#HSI  RP28032",
             "type": "牛熊证",
@@ -62949,6 +62817,12 @@
         {
             "code": "54407",
             "name": "CI#HSI  RP2808G",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54409",
+            "name": "JP#MTUANRC2710C",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62967,6 +62841,12 @@
         {
             "code": "54413",
             "name": "BI#HSI  RP28036",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54415",
+            "name": "JP#ALIBARC2708S",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -62995,6 +62875,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54424",
+            "name": "JP#ZAI  RC2707F",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54426",
             "name": "UB#HSTECRP2712D",
             "type": "牛熊证",
@@ -63019,14 +62905,32 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54431",
+            "name": "BP#HSI  RP2910O",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54432",
             "name": "HS#HSI  RP29014",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54433",
+            "name": "BP#HSI  RP2903M",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54434",
             "name": "UB#HKEX RC2704E",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54437",
+            "name": "BP#HSI  RP2903Q",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63045,6 +62949,12 @@
         {
             "code": "54441",
             "name": "UB#HSCEIRP2712A",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54443",
+            "name": "BP#HSI  RC27078",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63097,6 +63007,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54457",
+            "name": "BP#HSI  RC2707P",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54459",
             "name": "CI#HSI  RP2808J",
             "type": "牛熊证",
@@ -63105,6 +63021,18 @@
         {
             "code": "54460",
             "name": "CI#HSI  RP2808K",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54461",
+            "name": "BP#HSI  RC27096",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54462",
+            "name": "BP#HSI  RC2709B",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63127,8 +63055,32 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54467",
+            "name": "BP#TENCTRC2706W",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54472",
             "name": "DS#HSI  RP2803I",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54473",
+            "name": "BP#SMIC RC2706O",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54476",
+            "name": "BP#XIAMIRC2706M",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54479",
+            "name": "BP#XIAMIRC2706N",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63187,8 +63139,32 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54491",
+            "name": "BP#BYD  RC2706L",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54492",
             "name": "UB#BYD  RP2811A",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54493",
+            "name": "BP#POMRTRC2706F",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54494",
+            "name": "BP#ZAI  RC2706H",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54496",
+            "name": "BI#HSI  RC2809J",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63219,6 +63195,12 @@
         {
             "code": "54504",
             "name": "SG#ICBC RC2710A",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54506",
+            "name": "BI#HSI  RP29043",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63259,6 +63241,18 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54513",
+            "name": "HU#BYD  RC2707C",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54514",
+            "name": "HU#HSBC RC2803B",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54515",
             "name": "SG#HSBC RP2812C",
             "type": "牛熊证",
@@ -63289,6 +63283,18 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54520",
+            "name": "HU#ZAI  RC2708B",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54521",
+            "name": "HU#HSI  RC2810C",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54522",
             "name": "BI#POMRTRP2808G",
             "type": "牛熊证",
@@ -63309,6 +63315,12 @@
         {
             "code": "54527",
             "name": "SG#HSI  RP2904Z",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54529",
+            "name": "HU#HSI  RC2810A",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63343,6 +63355,18 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54543",
+            "name": "HU#HSI  RC2810F",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54544",
+            "name": "HU#HSI  RP2902H",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54550",
             "name": "MS#HSI  RP2902O",
             "type": "牛熊证",
@@ -63355,8 +63379,20 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54552",
+            "name": "DS#HSI  RP2909C",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54554",
             "name": "SG#HKEX RP2811A",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54555",
+            "name": "DS#HSI  RP2909D",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63369,6 +63405,12 @@
         {
             "code": "54560",
             "name": "SG#XIAMIRP2812T",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54561",
+            "name": "DS#HSI  RC2810J",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63391,8 +63433,20 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54567",
+            "name": "DS#HSI  RC2810O",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54568",
             "name": "HU#TENCTRP2812B",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54569",
+            "name": "MS#HSI  RP29102",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63415,6 +63469,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54578",
+            "name": "MS#HSI  RC2811L",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54579",
             "name": "UB#JDCOMRC2805I",
             "type": "牛熊证",
@@ -63433,6 +63493,18 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54585",
+            "name": "UB#HSI  RP2910S",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54586",
+            "name": "UB#HSI  RP29034",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54587",
             "name": "UB#XIAMIRC2612L",
             "type": "牛熊证",
@@ -63445,8 +63517,26 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54589",
+            "name": "UB#HSI  RP2903P",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54590",
             "name": "BP#HSI  RP2905Q",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54591",
+            "name": "UB#HSI  RC2809N",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54592",
+            "name": "UB#ZAI  RC2707E",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63511,6 +63601,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54610",
+            "name": "UB#CATL RC2709B",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54614",
             "name": "JP#BYD  RP2810A",
             "type": "牛熊证",
@@ -63535,14 +63631,56 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54627",
+            "name": "UB#BYD  RC2707K",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54628",
+            "name": "UB#HSI  RC2809S",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54630",
+            "name": "UB#KINGBRP2705A",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54634",
+            "name": "UB#HSI  RP29039",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54635",
             "name": "UB#XIAMIRP2612H",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54636",
+            "name": "UB#HSI  RC2810H",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54638",
+            "name": "UB#HSI  RP2903O",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54641",
             "name": "CI#HSI  RP2904X",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54644",
+            "name": "UB#HSI  RC2809W",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63589,14 +63727,74 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54655",
+            "name": "SG#HSI  RC2810F",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54656",
+            "name": "SG#HSI  RC2810M",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54657",
+            "name": "SG#HSI  RC28112",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54658",
+            "name": "SG#HSI  RP29094",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54660",
+            "name": "SG#HSI  RP2912A",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54662",
             "name": "MS#HSI  RP29025",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54665",
+            "name": "SG#TENCTRC27067",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54667",
+            "name": "SG#XIAMIRC2707C",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54668",
             "name": "BP#POMRTRP2806H",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54670",
+            "name": "SG#ZAI  RC2710E",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54672",
+            "name": "SG#ALIBARC2707J",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54674",
+            "name": "SG#BYD  RC2709A",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63609,6 +63807,18 @@
         {
             "code": "54676",
             "name": "HU#HSI  RP2803U",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54678",
+            "name": "SG#BYD  RP2811D",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54679",
+            "name": "SG#HSI  RC2809T",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63685,6 +63895,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54704",
+            "name": "SG#HSI  RP2912B",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54709",
             "name": "UB#YOFC RP2812C",
             "type": "牛熊证",
@@ -63709,8 +63925,20 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54715",
+            "name": "SG#HSI  RP2912C",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54717",
             "name": "UB#CCB  RC2808E",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54718",
+            "name": "CI#HSI  RP2910K",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63741,6 +63969,12 @@
         {
             "code": "54728",
             "name": "CI#HSI  RP2902Y",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54729",
+            "name": "CI#HSI  RC2812L",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -63781,6 +64015,12 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
+            "code": "54739",
+            "name": "CI#HSI  RC2812W",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
             "code": "54740",
             "name": "BP#HSI  RP2804J",
             "type": "牛熊证",
@@ -63789,6 +64029,12 @@
         {
             "code": "54741",
             "name": "BP#HSI  RP2804K",
+            "type": "牛熊证",
+            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
+        },
+        {
+            "code": "54742",
+            "name": "CI#HSI  RP2911H",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -66159,12 +66405,6 @@
         {
             "code": "55630",
             "name": "UB#TENCTRP28128",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "55631",
-            "name": "DS#HSI  RC2809T",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -70699,12 +70939,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "57799",
-            "name": "MS#HSI  RC2812C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "57800",
             "name": "HS#CCB  RC2710C",
             "type": "牛熊证",
@@ -72685,12 +72919,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "58923",
-            "name": "JP#HSBC RC2809J",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "58927",
             "name": "CI#HSI  RP2710A",
             "type": "牛熊证",
@@ -72775,12 +73003,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "58961",
-            "name": "MS#HSBC RC2803G",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "58962",
             "name": "BI#HSI  RP28043",
             "type": "牛熊证",
@@ -72855,12 +73077,6 @@
         {
             "code": "59028",
             "name": "MS#HSI  RP2804M",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "59037",
-            "name": "SG#HSI  RC2810N",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -74347,12 +74563,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "59633",
-            "name": "DS#HSI  RC2811J",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "59634",
             "name": "UB#HSTECRP2812G",
             "type": "牛熊证",
@@ -74827,12 +75037,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "59847",
-            "name": "JP#HSI  RC2909L",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "59851",
             "name": "UB#HSTECRP2812E",
             "type": "牛熊证",
@@ -74841,12 +75045,6 @@
         {
             "code": "59854",
             "name": "BP#HSBC RP2901C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "59857",
-            "name": "JP#HSI  RC29091",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -75003,12 +75201,6 @@
         {
             "code": "59912",
             "name": "BP#HSI  RP29042",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "59913",
-            "name": "HS#HSI  RC28122",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -75889,12 +76081,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "60361",
-            "name": "UB#ALIBARC2707Z",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "60364",
             "name": "CI#HSI  RP2808Y",
             "type": "牛熊证",
@@ -76005,12 +76191,6 @@
         {
             "code": "60428",
             "name": "CT#HSI  RP2702K",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "60431",
-            "name": "DS#HSI  RC28103",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -76279,18 +76459,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "60592",
-            "name": "JP#HSI  RC2909X",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "60593",
-            "name": "JP#HSI  RC2909F",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "60600",
             "name": "HU#HSBC RP2810C",
             "type": "牛熊证",
@@ -76335,12 +76503,6 @@
         {
             "code": "60624",
             "name": "SG#HSI  RP28033",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "60625",
-            "name": "GJ#HSI  RC2810Y",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -76425,12 +76587,6 @@
         {
             "code": "60669",
             "name": "SG#MTUANRP28128",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "60671",
-            "name": "BP#HSI  RC2812A",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -76611,12 +76767,6 @@
         {
             "code": "60766",
             "name": "CI#HSI  RP28106",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "60769",
-            "name": "HS#HSI  RC2810N",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -77193,12 +77343,6 @@
         {
             "code": "61033",
             "name": "HU#TENCTRP2809B",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "61038",
-            "name": "JP#HSI  RC2809Z",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -77797,18 +77941,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "61326",
-            "name": "SG#HSI  RC2809B",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "61329",
-            "name": "SG#HSI  RC2809U",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "61332",
             "name": "UB#HSI  RP2808M",
             "type": "牛熊证",
@@ -77925,12 +78057,6 @@
         {
             "code": "61384",
             "name": "SG#HSBC RC2712A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "61386",
-            "name": "UB#HSI  RC2810P",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -78067,12 +78193,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "61478",
-            "name": "DS#HSI  RC2809W",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "61486",
             "name": "JP#BAIDURP2710C",
             "type": "牛熊证",
@@ -78157,12 +78277,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "61535",
-            "name": "JP#HSI  RC2909S",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "61566",
             "name": "HS#JDCOMRC2612F",
             "type": "牛熊证",
@@ -78225,12 +78339,6 @@
         {
             "code": "61606",
             "name": "SG#HSI  RP2903D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "61609",
-            "name": "DS#HSI  RC2811R",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -78391,20 +78499,8 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "61709",
-            "name": "BP#HSI  RC2709L",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "61710",
             "name": "BP#HSI  RP2904N",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "61711",
-            "name": "BP#HSI  RC2709M",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -78753,12 +78849,6 @@
         {
             "code": "61890",
             "name": "JP#HKEX RC2709E",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "61891",
-            "name": "MS#HSI  RC2809Z",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -79249,12 +79339,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "62108",
-            "name": "SG#HSI  RC2810G",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "62110",
             "name": "SG#HSI  RC2811R",
             "type": "牛熊证",
@@ -79429,12 +79513,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "62196",
-            "name": "HS#HSI  RC2910C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "62198",
             "name": "UB#ZAI  RC2707A",
             "type": "牛熊证",
@@ -79473,12 +79551,6 @@
         {
             "code": "62227",
             "name": "UB#MIMAXRC2707A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "62230",
-            "name": "UB#HSI  RC2810Z",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -79711,12 +79783,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "62359",
-            "name": "HS#HSI  RC2909C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "62361",
             "name": "HS#BYD  RP2811A",
             "type": "牛熊证",
@@ -79753,20 +79819,8 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "62381",
-            "name": "JP#HSI  RC2909E",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "62384",
             "name": "SG#HSI  RP2904A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "62387",
-            "name": "GJ#HSI  RC28104",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -79785,12 +79839,6 @@
         {
             "code": "62401",
             "name": "GJ#HSI  RP2904I",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "62402",
-            "name": "JP#ALIBARC2708Q",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -79951,12 +79999,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "62489",
-            "name": "BP#HSI  RC2709R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "62493",
             "name": "GJ#HSI  RP2804J",
             "type": "牛熊证",
@@ -79983,12 +80025,6 @@
         {
             "code": "62503",
             "name": "SG#TENCTRP2812S",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "62507",
-            "name": "BP#ALIBARC2706U",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -80163,12 +80199,6 @@
         {
             "code": "62622",
             "name": "HS#ZIJINRP2811E",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "62623",
-            "name": "HS#ALIBARC2707D",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -80395,20 +80425,8 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "62725",
-            "name": "UB#HSI  RC28106",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "62727",
             "name": "SG#ALIBARP28109",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "62728",
-            "name": "SG#HSI  RC2811X",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -81241,12 +81259,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "63062",
-            "name": "BP#HSI  RC27095",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "63063",
             "name": "JP#MTUANRP2811I",
             "type": "牛熊证",
@@ -81579,12 +81591,6 @@
         {
             "code": "63227",
             "name": "SG#HSI  RP2902R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "63231",
-            "name": "JP#PINANRC2710M",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -84495,12 +84501,6 @@
         {
             "code": "64807",
             "name": "JP#ICBC RC2708D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "64809",
-            "name": "UB#HSBC RC2809J",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -89227,12 +89227,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "67349",
-            "name": "SG#HSI  RC27102",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "67352",
             "name": "HS#HUAHORP2812K",
             "type": "牛熊证",
@@ -89485,12 +89479,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "67433",
-            "name": "HS#HSI  RC2709L",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "67434",
             "name": "BP#POMRTRP28065",
             "type": "牛熊证",
@@ -89715,12 +89703,6 @@
         {
             "code": "67571",
             "name": "UB#MIMAXRC2705A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "67575",
-            "name": "MS#HSI  RC2803B",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -90033,12 +90015,6 @@
         {
             "code": "67729",
             "name": "SG#XIAMIRC2701Q",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "67737",
-            "name": "UB#HSI  RC27109",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -90451,12 +90427,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "67940",
-            "name": "BP#HSI  RC2810R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "67942",
             "name": "HU#HSI  RP2803J",
             "type": "牛熊证",
@@ -90565,12 +90535,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "67984",
-            "name": "HU#HSI  RC28092",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "67985",
             "name": "GJ#HSI  RC2711G",
             "type": "牛熊证",
@@ -90655,12 +90619,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68017",
-            "name": "BI#HSI  RC27126",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68018",
             "name": "SG#HSBC RP2801C",
             "type": "牛熊证",
@@ -90675,18 +90633,6 @@
         {
             "code": "68024",
             "name": "JP#HSI  RP2910F",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68027",
-            "name": "JP#HSI  RC2809Q",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68030",
-            "name": "MS#HSI  RC2711D",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -90727,12 +90673,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68049",
-            "name": "HS#HSI  RC2709Q",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68051",
             "name": "HS#HSI  RC27115",
             "type": "牛熊证",
@@ -90753,12 +90693,6 @@
         {
             "code": "68057",
             "name": "BP#HSI  RP2805R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68065",
-            "name": "CI#HSI  RC2804C",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -90841,12 +90775,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68097",
-            "name": "BI#HSI  RC28093",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68098",
             "name": "BI#HSI  RC2809C",
             "type": "牛熊证",
@@ -90855,12 +90783,6 @@
         {
             "code": "68101",
             "name": "CT#CLIFERC2712A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68105",
-            "name": "UB#ALIBARC2612N",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -91003,12 +90925,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68178",
-            "name": "BP#HSI  RC2810J",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68181",
             "name": "UB#NTES RP2704A",
             "type": "牛熊证",
@@ -91035,12 +90951,6 @@
         {
             "code": "68189",
             "name": "JP#ALIBARC2807B",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68193",
-            "name": "UB#HSI  RC2710W",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -91089,12 +90999,6 @@
         {
             "code": "68218",
             "name": "UB#POMRTRP2807B",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68222",
-            "name": "SG#HSI  RC2708S",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -91209,12 +91113,6 @@
         {
             "code": "68283",
             "name": "BI#SMIC RP2812G",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68289",
-            "name": "SG#HSI  RC28106",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -91543,12 +91441,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68426",
-            "name": "SG#HSI  RC2711R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68428",
             "name": "UB#CMB  RC2708C",
             "type": "牛熊证",
@@ -91587,12 +91479,6 @@
         {
             "code": "68439",
             "name": "CT#HSI  RC2612C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68441",
-            "name": "CT#HSI  RC2707P",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -91657,12 +91543,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68468",
-            "name": "HS#HSI  RC2803W",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68470",
             "name": "HS#HSI  RC2803X",
             "type": "牛熊证",
@@ -91681,26 +91561,8 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68483",
-            "name": "UB#HSI  RC2803K",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68484",
             "name": "HS#KINGBRP2809A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68485",
-            "name": "UB#HSI  RC27129",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68487",
-            "name": "SG#HSI  RC2810B",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -91867,18 +91729,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68555",
-            "name": "GJ#HSI  RC2711R",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68560",
-            "name": "CI#HSI  RC2809X",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68561",
             "name": "CI#HSI  RC2709Q",
             "type": "牛熊证",
@@ -91927,12 +91777,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68577",
-            "name": "HS#HSI  RC28031",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68578",
             "name": "UB#CNOOCRP2704A",
             "type": "牛熊证",
@@ -91953,12 +91797,6 @@
         {
             "code": "68584",
             "name": "HS#POMRTRP2710C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68592",
-            "name": "SG#HSI  RC2711S",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -91989,12 +91827,6 @@
         {
             "code": "68607",
             "name": "SG#HSI  RC2708T",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68608",
-            "name": "SG#HSI  RC2710Y",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -92083,12 +91915,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68677",
-            "name": "UB#HSI  RC2803N",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68678",
             "name": "UB#HSI  RC27116",
             "type": "牛熊证",
@@ -92125,12 +91951,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68696",
-            "name": "SG#HSI  RC2711V",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68702",
             "name": "UB#CLIFERC2808F",
             "type": "牛熊证",
@@ -92163,12 +91983,6 @@
         {
             "code": "68728",
             "name": "DS#HSI  RP2902C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68736",
-            "name": "CI#HSI  RC2809H",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -92395,12 +92209,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "68892",
-            "name": "UB#HSI  RC2712D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "68894",
             "name": "JP#POMRTRP2808J",
             "type": "牛熊证",
@@ -92475,12 +92283,6 @@
         {
             "code": "68941",
             "name": "UB#TENCTRP2807I",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "68947",
-            "name": "JP#HSI  RC2910T",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -92571,12 +92373,6 @@
         {
             "code": "69025",
             "name": "SG#ALIBARC2707I",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "69031",
-            "name": "BI#HSI  RC27128",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -92685,12 +92481,6 @@
         {
             "code": "69098",
             "name": "UB#CCB  RP2811C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "69105",
-            "name": "UB#HSI  RC2809X",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -93001,18 +92791,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "69283",
-            "name": "UB#HSI  RC2712G",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "69284",
-            "name": "UB#HSI  RC2712H",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "69290",
             "name": "JP#HSI  RP28088",
             "type": "牛熊证",
@@ -93189,12 +92967,6 @@
         {
             "code": "69331",
             "name": "MS#TENCTRC2706D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "69334",
-            "name": "BP#HSBC RC2805O",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -93445,12 +93217,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "69505",
-            "name": "JP#TENCTRC27066",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "69506",
             "name": "HS#POMRTRC2702A",
             "type": "牛熊证",
@@ -93603,12 +93369,6 @@
         {
             "code": "69585",
             "name": "GJ#HSI  RP2904D",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "69586",
-            "name": "UB#TENCTRC2612K",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -93895,12 +93655,6 @@
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
         {
-            "code": "69749",
-            "name": "SG#HSI  RC2712S",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
             "code": "69753",
             "name": "UB#HSI  RP29104",
             "type": "牛熊证",
@@ -93909,12 +93663,6 @@
         {
             "code": "69755",
             "name": "JP#CLIFERP2808A",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "69757",
-            "name": "UB#SMIC RC2707A",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
@@ -94029,12 +93777,6 @@
         {
             "code": "69827",
             "name": "UB#MTUANRP2808C",
-            "type": "牛熊证",
-            "sub_type": "Callable Bull/Bear Contracts 牛熊证"
-        },
-        {
-            "code": "69838",
-            "name": "SG#HSI  RC2809O",
             "type": "牛熊证",
             "sub_type": "Callable Bull/Bear Contracts 牛熊证"
         },
